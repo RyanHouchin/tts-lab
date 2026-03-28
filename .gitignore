@@ -1,0 +1,8 @@
+venv/
+fish-venv/
+fish-speech/
+__pycache__/
+output/
+voices/
+*.pyc
+.DS_Store
